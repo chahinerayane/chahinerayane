@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**chahinerayane/chahinerayane** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a cybersecurity learner passionate about networking, programming, and information security.
 
-Here are some ideas to get you started:
+- 🌱 **Currently learning:** CCNA, C programming, and improving my Python skills.
+- 💻 **Working with:** Linux, Python, C, Git, and Cisco Packet Tracer.
+- 🎯 **Interests:** Networking, Web Penetration Testing, and Red Teaming.
+- 📚 **Certification Goals:**
+  - Google Cybersecurity Professional Certificate
+  - CompTIA Security+
+  - CCNA (long-term goal)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Platforms
+
+- 💡 [HackerRank](https://www.hackerrank.com/profile/chahinerayane815)
+- 🐙 [GitHub](https://github.com/jahanamV2)
+
+---
+
+⚡ *Always learning, practicing, and building.*
