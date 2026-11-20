@@ -14,8 +14,7 @@ I'm a first-year student at **EMSI**, passionate about cybersecurity, networking
 - OSCP
 - CRTO
 - OSEP
-- CCNA – Currently developing my networking knowledge. Planning to pursue the certification later due to financial priorities.
-
+- CCNA – Currently developing my networking knowledge. 
 ### 🔗 Platforms
 
 - 💡 [HackerRank](https://www.hackerrank.com/profile/chahinerayane815)
