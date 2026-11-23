@@ -18,7 +18,7 @@ I'm a first-year student at **EMSI**, passionate about cybersecurity, networking
 ### 🔗 Platforms
 
 - 💡 [HackerRank](https://www.hackerrank.com/profile/chahinerayane815)
-- 🐙 [GitHub](https://github.com/jahanamV2)
+- 🐙 [GitHub](https://github.com/chahinerayane)
 
 ---
 
