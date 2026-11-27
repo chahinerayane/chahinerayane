@@ -27,6 +27,7 @@ I'm a first-year student at **EMSI**, passionate about cybersecurity, networking
 - OSCP
 - CRTO
 - OSEP
+- OSWE
 - CCNA – Currently developing my networking knowledge. 
 ### 🔗 Platforms
 
