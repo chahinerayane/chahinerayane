@@ -3,7 +3,7 @@
 I'm a first-year student at **EMSI**, passionate about cybersecurity, networking, and programming.
 
 - 🌱 **Currently learning:** CCNA, C programming, and improving my Python skills.
-- 💻 **Working with:** Linux, Python, C, Git, and Cisco Packet Tracer.
+- 💻 **Working with:** Linux, Python, C, and Cisco Packet Tracer.
 - 🎯 **Interests:** Networking, Web Penetration Testing, and Red Teaming.
 
 
